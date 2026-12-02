@@ -1,0 +1,14 @@
+{
+  "name": "contentlabs",
+  "version": "1.0.0",
+  "description": "Doradca ContentLabs (contentlabs.pl, Poznań): pomaga dobrać usługę ContentLabs do potrzeb firmy, wskazuje stronę i nagranie i podaje tekst do formularza kontaktu. ContentLabs advisor: matches a ContentLabs service to your business and prepares the contact form text.",
+  "author": {
+    "name": "ContentLabs",
+    "email": "kontakt@contentlabs.pl",
+    "url": "https://contentlabs.pl"
+  },
+  "homepage": "https://contentlabs.pl/skill",
+  "repository": "https://github.com/xSuri/contentlabs-skill",
+  "license": "LicenseRef-ContentLabs-All-Rights-Reserved",
+  "keywords": ["contentlabs", "website", "ecommerce", "ai", "crm", "seo", "geo", "poland", "polski"]
+}

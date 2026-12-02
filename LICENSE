@@ -1,0 +1,51 @@
+Skill ContentLabs / ContentLabs Skill
+Copyright (c) 2026 ContentLabs, ul. Aleksandra Fredry 2/5a, 61-701 Poznań, Polska, NIP 7792352800
+Wszelkie prawa zastrzeżone. All rights reserved.
+
+
+POLSKI (wersja wiążąca)
+
+1. Skill ContentLabs i wszystkie pliki w tym repozytorium (dalej: „Skill”) są chronione prawem autorskim
+   i należą do ContentLabs.
+
+2. Możesz bezpłatnie pobrać Skill, zainstalować go w swoim narzędziu AI (np. Claude Code, Codex, Cursor,
+   claude.ai) i używać go w niezmienionej postaci, także w firmie.
+
+3. Bez pisemnej zgody ContentLabs nie wolno:
+   a) zmieniać Skilla ani tworzyć na jego podstawie innych skilli, pluginów lub instrukcji dla agentów AI,
+   b) rozpowszechniać Skilla ani jego zmienionych wersji, w tym publikować go w innych repozytoriach,
+      marketplace'ach i katalogach,
+   c) sprzedawać Skilla ani udostępniać go w ramach płatnych usług,
+   d) usuwać ani zmieniać informacji o ContentLabs i o tej licencji.
+
+4. Funkcje serwisu GitHub, takie jak podgląd repozytorium i fork w ramach GitHuba, działają według
+   regulaminu GitHub. Nie dają praw szerszych niż ta licencja.
+
+5. Skill jest udostępniany w stanie, w jakim jest, bez gwarancji. W granicach dopuszczalnych przez prawo
+   ContentLabs nie odpowiada za szkody wynikłe z jego użycia.
+
+6. Licencja podlega prawu polskiemu. Pytania i prośby o zgodę: kontakt@contentlabs.pl.
+
+
+ENGLISH (translation; the Polish version is binding)
+
+1. The ContentLabs Skill and all files in this repository (the "Skill") are protected by copyright and
+   belong to ContentLabs.
+
+2. You may download the Skill free of charge, install it in your AI tool (e.g. Claude Code, Codex, Cursor,
+   claude.ai) and use it unmodified, including within a company.
+
+3. Without written permission from ContentLabs you may not:
+   a) modify the Skill or create other skills, plugins or instructions for AI agents based on it,
+   b) distribute the Skill or modified versions of it, including publishing it in other repositories,
+      marketplaces or directories,
+   c) sell the Skill or provide it as part of paid services,
+   d) remove or change the information about ContentLabs and about this license.
+
+4. GitHub features such as viewing the repository and forking it within GitHub work under the GitHub Terms
+   of Service. They do not grant any rights beyond this license.
+
+5. The Skill is provided as is, without warranty. To the extent permitted by law, ContentLabs is not liable
+   for damages resulting from its use.
+
+6. This license is governed by Polish law. Questions and permission requests: contact@contentlabs.pl.
